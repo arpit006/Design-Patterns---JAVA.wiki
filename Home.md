@@ -1,0 +1,1 @@
+This repo is to provide easy explanations to Design Patterns using JAVA
